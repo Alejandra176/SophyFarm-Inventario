@@ -1,2 +1,2 @@
 # SophyFarm-Inventario
-Desarrollo de un sistema de gestión de inventario para una farmacia
+Desarrollo de un sistema de gestión de inventarios orientado al control y administración de productos de una farmacia
